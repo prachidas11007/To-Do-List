@@ -1,0 +1,55 @@
+:root {
+    /* 🎨 Soft Pastel Palette - Darkened for Visibility */
+    --pastel-pink: #FFB5C2;
+    /* Darker Pink */
+    --pastel-blue: #90AFC5;
+    /* Darker Blue */
+    --pastel-mint: #A2D9A2;
+    /* Darker Mint */
+    --pastel-lavender: #D1D1F5;
+    /* Darker Lavender */
+    --pastel-yellow: #F4E06D;
+    /* Darker Yellow for text visibility */
+    --pastel-peach: #FF9E99;
+    /* Darker Peach */
+
+    /* 🖋 Typography */
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* 🌤️ Light Theme (Default) */
+    --bg-main: #FDFBF7;
+    --bg-surface: #FFFFFF;
+    --bg-sidebar: #FFF0F5;
+
+    --text-primary: #4A4A4A;
+    --text-secondary: #888888;
+    --text-accent: #FF9AA2;
+
+    --border-color: #F0F0F0;
+    --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.05);
+    --shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-full: 999px;
+
+    /* 🚦 Priority Colors */
+    --priority-high: var(--pastel-peach);
+    --priority-medium: var(--pastel-yellow);
+    --priority-low: var(--pastel-mint);
+}
+
+[data-theme="dark"] {
+    /* 🌙 Dark Theme Overrides */
+    --bg-main: #1A1A1A;
+    --bg-surface: #252525;
+    --bg-sidebar: #1F1F1F;
+
+    --text-primary: #E0E0E0;
+    --text-secondary: #AAAAAA;
+
+    --border-color: #333333;
+    --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
